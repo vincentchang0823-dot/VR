@@ -39,7 +39,7 @@ var APP_DATA = {
       ]
     }
   ],
-  "name": "清水巖正門",
+  "name": "Project Title",
   "settings": {
     "mouseViewMode": "drag",
     "autorotateEnabled": true,
